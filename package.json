@@ -1,0 +1,31 @@
+{
+  "name": "gatecheck-mcp",
+  "version": "0.1.0",
+  "description": "MCP server: check whether AI crawlers can read your site (llms.txt, agents.md, robots, JSON-LD) with dated evidence. Two tools: check_site, diff_site.",
+  "license": "MIT",
+  "bin": {
+    "gatecheck-mcp": "bin/gatecheck-mcp.cjs"
+  },
+  "scripts": {
+    "start": "node bin/gatecheck-mcp.cjs",
+    "test": "node test/test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "llms.txt",
+    "agents.md",
+    "ai-crawlers",
+    "robots.txt",
+    "json-ld"
+  ],
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ]
+}
