@@ -20,10 +20,18 @@ stay on your machine in `./.gatecheck/snapshots/` (override with `GATECHECK_SNAP
 
 ## Install
 
+Clone first (npm package not published yet):
+
+```bash
+git clone https://github.com/waveletbobo/gatecheck-mcp
+cd gatecheck-mcp
+npm test
+```
+
 ### Claude Code
 
 ```bash
-claude mcp add gatecheck -- npx -y gatecheck-mcp
+claude mcp add gatecheck -- node /absolute/path/to/gatecheck-mcp/bin/gatecheck-mcp.cjs
 ```
 
 ### Cursor
@@ -33,7 +41,7 @@ Add to `.cursor/mcp.json`:
 ```json
 {
   "mcpServers": {
-    "gatecheck": { "command": "npx", "args": ["-y", "gatecheck-mcp"] }
+    "gatecheck": { "command": "node", "args": ["/absolute/path/to/gatecheck-mcp/bin/gatecheck-mcp.cjs"] }
   }
 }
 ```
@@ -44,11 +52,11 @@ Add to `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.gatecheck]
-command = "npx"
-args = ["-y", "gatecheck-mcp"]
+command = "node"
+args = ["/absolute/path/to/gatecheck-mcp/bin/gatecheck-mcp.cjs"]
 ```
 
-From a clone instead: `node bin/gatecheck-mcp.cjs` (stdio transport).
+Stdio transport. No dependencies, Node >= 18.
 
 ## Example
 
